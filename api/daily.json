@@ -1,54 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 333,
-  "position": 333,
+  "day_index": 334,
+  "position": 334,
   "cycle_length_days": 1634,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-198",
+  "uid": "neurips-2025-spotlight-81",
   "conference": "NeurIPS",
   "year": 2025,
   "track": "Spotlight",
-  "title": "SGCD: Stain-Guided CycleDiffusion for Unsupervised Domain Adaptation of Histopathology Image Classification",
+  "title": "Algorithms and SQ Lower Bounds for Robustly Learning Real-valued Multi-Index Models",
   "authors": [
-   "Hsi-Ling Chen",
-   "Chun-Shien Lu",
-   "Pau-Choo Chung"
+   "Ilias Diakonikolas",
+   "Giannis Iakovidis",
+   "Daniel Kane",
+   "Lisheng Ren"
   ],
   "affiliation": "",
-  "summary": "The effectiveness of domain translation in addressing image-based problems of Unsupervised Domain Adaptation (UDA) depends on the quality of the translated images and the preservation of crucial discr",
+  "summary": "We study the complexity of learning real-valued Multi-Index Models (MIMs) under the Gaussian distribution",
   "links": {
-   "openreview": "https://openreview.net/forum?id=z2SGaPIhLT",
+   "openreview": "https://openreview.net/forum?id=cD4whTwm6G",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-81",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Algorithms and SQ Lower Bounds for Robustly Learning Real-valued Multi-Index Models",
-   "authors": [
-    "Ilias Diakonikolas",
-    "Giannis Iakovidis",
-    "Daniel Kane",
-    "Lisheng Ren"
-   ],
-   "affiliation": "",
-   "summary": "We study the complexity of learning real-valued Multi-Index Models (MIMs) under the Gaussian distribution",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=cD4whTwm6G",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-259",
    "conference": "NeurIPS",
@@ -105,6 +86,26 @@
    "summary": "We study the fundamental problem of estimating an unknown discrete distribution $p$ over $d$ symbols, given $n$ i",
    "links": {
     "openreview": "https://openreview.net/forum?id=K0FbK2GOGj",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-222",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Toward Semantically-Consistent Tuning-Free Customization for Rectified Flow Transformers",
+   "authors": [
+    "Jian Jin",
+    "Kai Zhang",
+    "Zhenyong Fu",
+    "Jian Yang"
+   ],
+   "affiliation": "Nanjing University of Science and Technology",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=Qbw59DT7mb",
     "arxiv": "",
     "detail": ""
    }
