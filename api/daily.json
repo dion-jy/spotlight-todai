@@ -1,54 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 337,
-  "position": 337,
+  "day_index": 338,
+  "position": 338,
   "cycle_length_days": 1634,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-336",
+  "uid": "neurips-2026-spotlight-222",
   "conference": "NeurIPS",
-  "year": 2025,
+  "year": 2026,
   "track": "Spotlight",
-  "title": "Instance-Optimality for Private KL Distribution Estimation",
+  "title": "Toward Semantically-Consistent Tuning-Free Customization for Rectified Flow Transformers",
   "authors": [
-   "Jiayuan Ye",
-   "Vitaly Feldman",
-   "Kunal Talwar"
+   "Jian Jin",
+   "Kai Zhang",
+   "Zhenyong Fu",
+   "Jian Yang"
   ],
-  "affiliation": "",
-  "summary": "We study the fundamental problem of estimating an unknown discrete distribution $p$ over $d$ symbols, given $n$ i",
+  "affiliation": "Nanjing University of Science and Technology",
+  "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=K0FbK2GOGj",
+   "openreview": "https://openreview.net/forum?id=Qbw59DT7mb",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-222",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Toward Semantically-Consistent Tuning-Free Customization for Rectified Flow Transformers",
-   "authors": [
-    "Jian Jin",
-    "Kai Zhang",
-    "Zhenyong Fu",
-    "Jian Yang"
-   ],
-   "affiliation": "Nanjing University of Science and Technology",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=Qbw59DT7mb",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-135",
    "conference": "NeurIPS",
@@ -105,6 +86,26 @@
    "summary": "Skill Incremental Learning (SIL) is the process by which an embodied agent expands and refines its skill set over time by leveraging experience gained through interaction with its environment or by th",
    "links": {
     "openreview": "https://openreview.net/forum?id=xmYT1JqVpj",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-102",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "On Universality Classes of Equivariant Networks",
+   "authors": [
+    "Marco Pacini",
+    "Gabriele Santin",
+    "Bruno Lepri",
+    "Shubhendu Trivedi"
+   ],
+   "affiliation": "",
+   "summary": "Equivariant neural networks provide a principled framework for incorporating symmetry into learning architectures and have been extensively analyzed through the lens of their *separation power*, that",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=V4YAS7NLXi",
     "arxiv": "",
     "detail": ""
    }
