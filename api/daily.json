@@ -1,54 +1,34 @@
 {
  "schema_version": 1,
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 338,
-  "position": 338,
+  "day_index": 339,
+  "position": 339,
   "cycle_length_days": 1634,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-222",
+  "uid": "neurips-2026-spotlight-135",
   "conference": "NeurIPS",
   "year": 2026,
   "track": "Spotlight",
-  "title": "Toward Semantically-Consistent Tuning-Free Customization for Rectified Flow Transformers",
+  "title": "MICE: Multi-animal Interaction Context Encoder — A Hierarchical Foundation Model for Mouse Behavior",
   "authors": [
-   "Jian Jin",
-   "Kai Zhang",
-   "Zhenyong Fu",
-   "Jian Yang"
+   "Yen-Shuo Su",
+   "Weihan Li",
+   "Anqi Wu"
   ],
-  "affiliation": "Nanjing University of Science and Technology",
+  "affiliation": "Georgia Institute of Technology",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=Qbw59DT7mb",
+   "openreview": "https://openreview.net/forum?id=h2uqXBSIOu",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-135",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "MICE: Multi-animal Interaction Context Encoder — A Hierarchical Foundation Model for Mouse Behavior",
-   "authors": [
-    "Yen-Shuo Su",
-    "Weihan Li",
-    "Anqi Wu"
-   ],
-   "affiliation": "Georgia Institute of Technology",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=h2uqXBSIOu",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "iclr-2026-oral-167",
    "conference": "ICLR",
@@ -106,6 +86,25 @@
    "summary": "Equivariant neural networks provide a principled framework for incorporating symmetry into learning architectures and have been extensively analyzed through the lens of their *separation power*, that",
    "links": {
     "openreview": "https://openreview.net/forum?id=V4YAS7NLXi",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-254",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "CoT Information: Improved Sample Complexity under Chain-of-Thought Supervision",
+   "authors": [
+    "Awni Altabaa",
+    "Omar Montasser",
+    "John Lafferty"
+   ],
+   "affiliation": "",
+   "summary": "Learning complex functions that involve multi-step reasoning poses a significant challenge for standard supervised learning from input-output examples",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=OkVQJZWGfn",
     "arxiv": "",
     "detail": ""
    }
