@@ -1,93 +1,36 @@
 {
  "schema_version": 1,
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 342,
-  "position": 342,
-  "cycle_length_days": 1634,
+  "day_index": 343,
+  "position": 343,
+  "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-102",
-  "conference": "NeurIPS",
-  "year": 2025,
-  "track": "Spotlight",
-  "title": "On Universality Classes of Equivariant Networks",
+  "uid": "iclr-2026-oral-88",
+  "conference": "ICLR",
+  "year": 2026,
+  "track": "Oral",
+  "title": "FALCON: Few-step Accurate Likelihoods for Continuous Flows",
   "authors": [
-   "Marco Pacini",
-   "Gabriele Santin",
-   "Bruno Lepri",
-   "Shubhendu Trivedi"
+   "Danyal Rehman",
+   "Tara Akhound-Sadegh",
+   "Artem Gazizov",
+   "Yoshua Bengio",
+   "Alexander Tong"
   ],
-  "affiliation": "",
-  "summary": "Equivariant neural networks provide a principled framework for incorporating symmetry into learning architectures and have been extensively analyzed through the lens of their *separation power*, that",
+  "affiliation": "Mila - Quebec Artificial Intelligence Institute",
+  "summary": "Few-step Flow Matching with Accurate Likelihoods for Scalable Boltzmann Generators",
   "links": {
-   "openreview": "https://openreview.net/forum?id=V4YAS7NLXi",
+   "openreview": "https://openreview.net/forum?id=FbssShlI4N",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-254",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "CoT Information: Improved Sample Complexity under Chain-of-Thought Supervision",
-   "authors": [
-    "Awni Altabaa",
-    "Omar Montasser",
-    "John Lafferty"
-   ],
-   "affiliation": "",
-   "summary": "Learning complex functions that involve multi-step reasoning poses a significant challenge for standard supervised learning from input-output examples",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=OkVQJZWGfn",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "neurips-2025-spotlight-335",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Exploration via Feature Perturbation in Contextual Bandits",
-   "authors": [
-    "Seouh-won Yi",
-    "Min-hwan Oh"
-   ],
-   "affiliation": "",
-   "summary": "We propose *feature perturbation*, a simple yet effective exploration strategy for contextual bandits that injects randomness directly into feature inputs, instead of randomizing unknown parameters or",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=gAddPMjmUc",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "iclr-2026-oral-88",
-   "conference": "ICLR",
-   "year": 2026,
-   "track": "Oral",
-   "title": "FALCON: Few-step Accurate Likelihoods for Continuous Flows",
-   "authors": [
-    "Danyal Rehman",
-    "Tara Akhound-Sadegh",
-    "Artem Gazizov",
-    "Yoshua Bengio",
-    "Alexander Tong"
-   ],
-   "affiliation": "Mila - Quebec Artificial Intelligence Institute",
-   "summary": "Few-step Flow Matching with Accurate Likelihoods for Scalable Boltzmann Generators",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=FbssShlI4N",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "iclr-2026-oral-18",
    "conference": "ICLR",
@@ -103,6 +46,66 @@
    "summary": "We study cross-domain lossy compression via constrained optimal transport with rate and classification constraints, derive closed-form tradeoffs, extend to perception divergences, and validate with deep restoration and inpainting experiments.",
    "links": {
     "openreview": "https://openreview.net/forum?id=mUIGdUTtk2",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-402",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "Online Strategic Classification With Noise and Partial Feedback",
+   "authors": [
+    "Tianrun Zhao",
+    "Xiaojie Mao",
+    "Yong Liang"
+   ],
+   "affiliation": "",
+   "summary": "In this paper, we study an online strategic classification problem, where a principal aims to learn an accurate binary linear classifier from sequentially arriving agents",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=Oo9KXaM6Mu",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-313",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Improved Leverage Score Sampling for Constrained Active Linear Regression",
+   "authors": [
+    "Aarshvi Gajjar",
+    "Syamantak Kumar",
+    "Aditya Makkar",
+    "Christopher Musco",
+    "Joey Zhou"
+   ],
+   "affiliation": "NYU",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=4DVNqdoLKl",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-274",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "ExtrapAir: Air Quality Inference at Unmonitored Locations via Weather-Bridged Spatial Attention",
+   "authors": [
+    "Gaoyun Lin",
+    "Binwu Wang",
+    "Zhengyang Zhou",
+    "Yang Wang"
+   ],
+   "affiliation": "University of Science and Technology of China",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=FBdLg0pxh3",
     "arxiv": "",
     "detail": ""
    }
