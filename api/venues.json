@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "total": 1634,
+ "total": 1625,
  "conferences": [
   "ICLR",
   "ICML",
@@ -26,12 +26,6 @@
    "year": 2026,
    "track": "Oral",
    "count": 168
-  },
-  {
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "count": 9
   },
   {
    "conference": "NeurIPS",

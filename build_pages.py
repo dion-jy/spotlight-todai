@@ -40,7 +40,7 @@ import os
 import re
 import shutil
 
-from slugs import paper_id, slug_map
+from slugs import paper_id, recent_key, slug_map
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 API_DIR = os.path.join(HERE, "api")
@@ -63,11 +63,10 @@ PILOT_UIDS = [
     "iclr-2026-oral-1",             # long author list, has affiliation + summary
     "iclr-2026-oral-2",             # non-ASCII title (U+2011 non-breaking hyphen)
     "icml-2026-oral-1",             # ICML oral: no summary, no affiliation, detail link only
-    "icml-2026-spotlight-2",        # the smallest venue (9 papers)
     "neurips-2025-oral-1",          # NeurIPS oral
     "neurips-2025-spotlight-163",   # today's "paper of the day"
     "neurips-2025-spotlight-223",   # short author list, no affiliation
-    "icml-2026-oral-26",            # merged duplicate: absorbs icml-2026-spotlight-1
+    "icml-2026-oral-26",            # ICML oral
 ]
 
 
@@ -271,7 +270,7 @@ def venue_slug(p):
 
 
 def group_by_venue(papers):
-    """ordered {venue_slug: [papers]}, biggest venue first.
+    """ordered {venue_slug: [papers]}, most recent venue first.
 
     The hubs are what turn a flat pile of 1162 pages into a crawlable tree:
     home -> 5 hubs -> every paper. Without them 188 papers had no inbound link
@@ -280,7 +279,7 @@ def group_by_venue(papers):
     groups = {}
     for p in papers:
         groups.setdefault(venue_slug(p), []).append(p)
-    return dict(sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])))
+    return dict(sorted(groups.items(), key=lambda kv: recent_key(kv[1][0])))
 
 
 # --------------------------------------------------------------------------- #

@@ -2,7 +2,7 @@
  "schema_version": 1,
  "source": "https://dion-jy.github.io/spotlight-todai",
  "license": "Curation free to use; papers follow their original sources.",
- "count": 1634,
+ "count": 1625,
  "fields": {
   "uid": "stable global id: <conference>-<year>-<track>-<id>, lowercase",
   "conference": "ICLR | ICML | NeurIPS",
@@ -5794,8 +5794,8 @@
     "Anders Bo Ipsen",
     "Stratis Skoulakis"
    ],
-   "affiliation": "",
-   "summary": "",
+   "affiliation": "Aarhus U",
+   "summary": "Analyzes the revenue efficiency of correlated equilibria in first-price auctions.",
    "links": {
     "openreview": "",
     "arxiv": "",
@@ -6327,8 +6327,8 @@
     "Tao Wang",
     "Edgar Dobriban"
    ],
-   "affiliation": "",
-   "summary": "",
+   "affiliation": "UPenn",
+   "summary": "Derives optimal decision rules from prediction sets.",
    "links": {
     "openreview": "",
     "arxiv": "",
@@ -6832,8 +6832,8 @@
     "James Ming Liang Ang",
     "Mohammad Emtiyaz Khan"
    ],
-   "affiliation": "",
-   "summary": "",
+   "affiliation": "TU Darmstadt / hessian.AI",
+   "summary": "Reinterprets and extends SVRG and its variants from a posterior-correction perspective.",
    "links": {
     "openreview": "",
     "arxiv": "",
@@ -8902,159 +8902,6 @@
     "openreview": "",
     "arxiv": "",
     "detail": "https://icml.cc/virtual/2026/oral/71182"
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-1",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Revenue Efficiency of Correlated Equilibria in First Price Auctions",
-   "authors": [
-    "Anders Bo Ipsen"
-   ],
-   "affiliation": "Aarhus U",
-   "summary": "Analyzes the revenue efficiency of correlated equilibria in first-price auctions.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-2",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "DecodeShare: Tracing the Shared Pathways of LLM Decode-Time Decisions",
-   "authors": [
-    "Bruce Shao"
-   ],
-   "affiliation": "Wake Forest U",
-   "summary": "An analysis method that traces and interprets the internal pathways shared by LLM decode-time decisions.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-3",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Online Conformal Prediction via Universal Portfolio Algorithms",
-   "authors": [
-    "Tuo Liu"
-   ],
-   "affiliation": "UPenn",
-   "summary": "Constructs online conformal prediction using universal portfolio algorithms.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-4",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Optimal Decision-Making Based on Prediction Sets",
-   "authors": [
-    "Yuting Wang"
-   ],
-   "affiliation": "UPenn",
-   "summary": "Derives optimal decision rules from prediction sets.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-5",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Theory-Level Autoformalization: From Isolated Statements to Unified Formal Knowledge Bases",
-   "authors": [
-    "Min et al."
-   ],
-   "affiliation": "UPenn",
-   "summary": "Goes beyond statement-level autoformalization to build a unified, theory-level formal knowledge base.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-6",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "When to Trust the Cheap Check: Weak and Strong Verification for Reasoning",
-   "authors": [
-    "Shayan Kiyani"
-   ],
-   "affiliation": "UPenn",
-   "summary": "A strategy combining cheap weak checks with expensive strong checks for verifying reasoning.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-7",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Fair Classification with Efficient and Post-hoc Controllable Fairness-Accuracy Trade-off",
-   "authors": [
-    "Maaya Sakata"
-   ],
-   "affiliation": "U Tsukuba / RIKEN AIP",
-   "summary": "A fair-classification method whose fairness-accuracy trade-off is efficiently and post-hoc controllable.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-8",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "SVRG and Beyond via Posterior Correction",
-   "authors": [
-    "Nico Daheim"
-   ],
-   "affiliation": "TU Darmstadt / hessian.AI",
-   "summary": "Reinterprets and extends SVRG and its variants from a posterior-correction perspective.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "icml-2026-spotlight-9",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Position: No Retroactive Cure for Infringement during Training",
-   "authors": [
-    "Satoru Utsunomiya"
-   ],
-   "affiliation": "U Tokyo",
-   "summary": "Position paper: IP infringement during the training stage cannot be cured retroactively.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": ""
    }
   },
   {

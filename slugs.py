@@ -37,6 +37,16 @@ def canonical_order(papers):
                                          paper_id(p)))
 
 
+# Same-year venues in calendar order; year comes from the data itself.
+CONF_MONTH = {"ICLR": 4, "ICML": 7, "NeurIPS": 12}
+
+
+def recent_key(p):
+    """Sort key: newest conference first, Oral before Spotlight. Use with a
+    stable sort so the order inside a venue is left as it was."""
+    return (-p["year"], -CONF_MONTH.get(p["conference"], 0), p["track"] != "Oral")
+
+
 def slug_map(papers):
     """{uid: slug} for every record, duplicates aliased onto their survivor.
 

@@ -26,7 +26,7 @@ import json
 import os
 import re
 
-from slugs import make_uid, slug_map
+from slugs import make_uid, recent_key, slug_map, slugify
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 COLLECTIONS = os.path.join(HERE, "data")
@@ -43,7 +43,8 @@ VENUE_DIR = os.path.join(HERE, "venue")
 FILES = [
     ("iclr-2026-oral.md",        "ICLR",    2026, "Oral"),
     ("icml-2026-oral.md",        "ICML",    2026, "Oral"),
-    ("icml-2026-spotlight.md",   "ICML",    2026, "Spotlight"),
+    # icml-2026-spotlight.md is kept but not built: icml.cc lists 0 official
+    # Spotlight events, and its 9 rows came from press releases.
     ("neurips-2025-oral.md",     "NeurIPS", 2025, "Oral"),
     ("neurips-2025-spotlight.md","NeurIPS", 2025, "Spotlight"),
     ("neurips-2026-oral.md",     "NeurIPS", 2026, "Oral"),
@@ -422,9 +423,22 @@ def main():
         key = "%s %d %s" % (conf, year, track)
         counts[key] = len(rows)
 
+    # icml-2026-spotlight.md adds no rows, but 3 of its papers are also ICML
+    # Orals: let it fill their empty affiliation / summary / links.
+    aux = {slugify(r["title"]): r
+           for r in parse_standard(os.path.join(COLLECTIONS, "icml-2026-spotlight.md"))}
+    for p in papers:
+        a = aux.get(slugify(p["title"])) if (p["conference"], p["year"]) == ("ICML", 2026) else None
+        if a:
+            for k in ("affiliation", "summary"):
+                p[k] = p[k] or a[k]
+            for k, v in a["links"].items():
+                p["links"][k] = p["links"][k] or v
+
     # Every record learns where its page lives. Duplicate records resolve to
     # the same slug, so both of their table rows link to the one canonical page.
     slugs, unique = slug_map(papers)
+    papers.sort(key=recent_key)
     for p in papers:
         p["slug"] = slugs[p["uid"]]
 
@@ -470,7 +484,7 @@ def main():
         print("NOTE: %d linked page(s) not built yet — run build_pages.py"
               % len(missing))
 
-    expected = 224 + 168 + 9 + 77 + 689 + 132 + 335
+    expected = 224 + 168 + 77 + 689 + 132 + 335
     if total != expected:
         print("WARNING: total %d != expected %d" % (total, expected))
     else:

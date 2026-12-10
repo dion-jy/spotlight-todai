@@ -2,49 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/venue/iclr-2026-oral/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/venue/icml-2026-oral/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/venue/icml-2026-spotlight/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/venue/neurips-2025-oral/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/venue/neurips-2025-spotlight/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/venue/neurips-2026-oral/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/venue/neurips-2026-spotlight/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1531,12 +1525,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-decodeshare-tracing-the-shared-pathways-of-llm-decode-time/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-detecting-the-semantic-fixed-point-a-geometric-framework-for/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1598,7 +1586,7 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-dpo-unchained-your-training-algorithm-is-secretly/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1646,12 +1634,6 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-expressivity-efficiency-tradeoffs-for-hybrid-sequence-models/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-fair-classification-with-efficient-and-post-hoc-controllable/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1766,7 +1748,7 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-incentivizing-truthfulness-and-collaborative-fairness-in/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1981,12 +1963,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-online-conformal-prediction-via-universal-portfolio/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-optimal-and-scalable-mapf-via-multi-marginal-optimal/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2060,12 +2036,6 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-position-irresponsible-ai-big-techs-influence-on-ai-research/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-position-no-retroactive-cure-for-infringement-during/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2311,12 +2281,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-theory-level-autoformalization-from-isolated-statements-to/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-threadweaver-adaptive-threading-for-efficient-parallel/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2414,12 +2378,6 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-when-the-prompt-becomes-visual-vision-centric-jailbreak/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dion-jy.github.io/spotlight-todai/paper/icml-2026-when-to-trust-the-cheap-check-weak-and-strong-verification/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3680,7 +3638,7 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/neurips-2025-efficient-fairness-performance-pareto-front-computation/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4382,7 +4340,7 @@
   </url>
   <url>
     <loc>https://dion-jy.github.io/spotlight-todai/paper/neurips-2025-improved-bounds-for-swap-multicalibration-and-swap/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

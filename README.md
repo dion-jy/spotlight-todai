@@ -68,11 +68,11 @@ Thousands of papers are accepted each year, but only the top 1-5% are designated
 | NeurIPS | 2025 | Spotlight | 689 | 🟡 raw (affiliation / summary to be enriched) |
 | ICLR | 2026 | Oral | 224 | ✅ (TLDR + affiliation) |
 | ICML | 2026 | Oral | 168 | ✅ (title + author; affiliation/summary pending OpenReview proceedings) |
-| ICML | 2026 | Spotlight | 9 | 🟡 partial (track not yet fully public; from institutional press releases) |
+| ICML | 2026 | Spotlight | 0 | icml.cc lists 0 official Spotlight events; not included |
 | NeurIPS | 2026 | Oral | 132 | 🟡 title + author/affiliation + OpenReview (official neurips.cc data; summary pending) |
 | NeurIPS | 2026 | Spotlight | 335 | 🟡 title + author/affiliation + OpenReview (official neurips.cc data; summary pending) |
 
-**1634 papers** total.
+**1625 papers** total.
 
 ## Website
 
@@ -84,7 +84,6 @@ A static, dependency-free site renders all papers in one searchable, filterable 
   [ICLR 2026 Oral](https://dion-jy.github.io/spotlight-todai/venue/iclr-2026-oral/) ·
   [ICML 2026 Oral](https://dion-jy.github.io/spotlight-todai/venue/icml-2026-oral/) ·
   [NeurIPS 2025 Oral](https://dion-jy.github.io/spotlight-todai/venue/neurips-2025-oral/) ·
-  [ICML 2026 Spotlight](https://dion-jy.github.io/spotlight-todai/venue/icml-2026-spotlight/) ·
   [NeurIPS 2026 Oral](https://dion-jy.github.io/spotlight-todai/venue/neurips-2026-oral/) ·
   [NeurIPS 2026 Spotlight](https://dion-jy.github.io/spotlight-todai/venue/neurips-2026-spotlight/)
 - Built from the `data/` markdown by [`build.py`](build.py) into [`data.json`](data.json).
@@ -97,7 +96,7 @@ The [`data/`](data/) folder holds per-conference markdown tables:
 - [`neurips-2025-spotlight.md`](data/neurips-2025-spotlight.md)
 - [`iclr-2026-oral.md`](data/iclr-2026-oral.md)
 - [`icml-2026-oral.md`](data/icml-2026-oral.md)
-- [`icml-2026-spotlight.md`](data/icml-2026-spotlight.md) — partial
+- [`icml-2026-spotlight.md`](data/icml-2026-spotlight.md) — unofficial (press releases), not built into the site
 
 Each paper: title / first author (affiliation) / OpenReview link / arXiv link / 1-2 line summary.
 
