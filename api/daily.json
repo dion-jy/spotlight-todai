@@ -1,56 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 346,
-  "position": 346,
+  "day_index": 347,
+  "position": 347,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-313",
+  "uid": "neurips-2026-spotlight-274",
   "conference": "NeurIPS",
   "year": 2026,
   "track": "Spotlight",
-  "title": "Improved Leverage Score Sampling for Constrained Active Linear Regression",
+  "title": "ExtrapAir: Air Quality Inference at Unmonitored Locations via Weather-Bridged Spatial Attention",
   "authors": [
-   "Aarshvi Gajjar",
-   "Syamantak Kumar",
-   "Aditya Makkar",
-   "Christopher Musco",
-   "Joey Zhou"
+   "Gaoyun Lin",
+   "Binwu Wang",
+   "Zhengyang Zhou",
+   "Yang Wang"
   ],
-  "affiliation": "NYU",
+  "affiliation": "University of Science and Technology of China",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=4DVNqdoLKl",
+   "openreview": "https://openreview.net/forum?id=FBdLg0pxh3",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-274",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "ExtrapAir: Air Quality Inference at Unmonitored Locations via Weather-Bridged Spatial Attention",
-   "authors": [
-    "Gaoyun Lin",
-    "Binwu Wang",
-    "Zhengyang Zhou",
-    "Yang Wang"
-   ],
-   "affiliation": "University of Science and Technology of China",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=FBdLg0pxh3",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2025-spotlight-599",
    "conference": "NeurIPS",
@@ -104,6 +83,29 @@
    "summary": "We consider the problem of validating whether a neural posterior estimate $q(\\theta \\mid x)$ is an accurate approximation to the true, unknown true posterior $p(\\theta \\mid x)$",
    "links": {
     "openreview": "https://openreview.net/forum?id=761hggw1Wx",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-610",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning",
+   "authors": [
+    "Jiaru Zou",
+    "Yikun Ban",
+    "Zihao Li",
+    "Yunzhe Qi",
+    "Ruizhong Qiu",
+    "Ling Yang",
+    "Jingrui He"
+   ],
+   "affiliation": "",
+   "summary": "Large language models are typically adapted to downstream tasks through supervised fine-tuning on domain-specific data",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=MRvxlTlkNQ",
     "arxiv": "",
     "detail": ""
    }
