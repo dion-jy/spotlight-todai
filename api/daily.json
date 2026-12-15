@@ -1,73 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 347,
-  "position": 347,
+  "day_index": 349,
+  "position": 349,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-274",
+  "uid": "neurips-2026-oral-87",
   "conference": "NeurIPS",
   "year": 2026,
-  "track": "Spotlight",
-  "title": "ExtrapAir: Air Quality Inference at Unmonitored Locations via Weather-Bridged Spatial Attention",
+  "track": "Oral",
+  "title": "Certifiably Optimal Robust Angular Synchronization",
   "authors": [
-   "Gaoyun Lin",
-   "Binwu Wang",
-   "Zhengyang Zhou",
-   "Yang Wang"
+   "Daniel Barath",
+   "Keisuke Tateno",
+   "Marc Pollefeys",
+   "Federico Tombari"
   ],
-  "affiliation": "University of Science and Technology of China",
+  "affiliation": "ETHZ - ETH Zurich",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=FBdLg0pxh3",
+   "openreview": "https://openreview.net/forum?id=M7UwJ21cjC",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-599",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Geometry Meets Incentives: Sample-Efficient Incentivized Exploration with Linear Contexts",
-   "authors": [
-    "Benjamin Schiffer",
-    "Mark Sellke"
-   ],
-   "affiliation": "",
-   "summary": "In the incentivized exploration model, a principal aims to explore and learn over time by interacting with a sequence of self-interested agents",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=nwlX15Wnr9",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
-  {
-   "uid": "neurips-2026-oral-87",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Oral",
-   "title": "Certifiably Optimal Robust Angular Synchronization",
-   "authors": [
-    "Daniel Barath",
-    "Keisuke Tateno",
-    "Marc Pollefeys",
-    "Federico Tombari"
-   ],
-   "affiliation": "ETHZ - ETH Zurich",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=M7UwJ21cjC",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2025-spotlight-441",
    "conference": "NeurIPS",
@@ -106,6 +68,49 @@
    "summary": "Large language models are typically adapted to downstream tasks through supervised fine-tuning on domain-specific data",
    "links": {
     "openreview": "https://openreview.net/forum?id=MRvxlTlkNQ",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-oral-72",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Oral",
+   "title": "CURE: Counterfactual Unsafe-token Re-masking for Diffusion Large Language Model Test-time Alignment",
+   "authors": [
+    "Lichao Wang",
+    "Mingquan Zhang",
+    "Xian Zhang",
+    "Juntao Dai",
+    "Chi Liu",
+    "Yaodong Yang",
+    "Jingwei Yi"
+   ],
+   "affiliation": "Beijing Institute of Technology",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=XF2UgJwAIj",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-114",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "Forecasting in Offline Reinforcement Learning for Non-stationary Environments",
+   "authors": [
+    "Suzan Ece Ada",
+    "Georg Martius",
+    "Emre Ugur",
+    "Erhan Oztop"
+   ],
+   "affiliation": "",
+   "summary": "Offline Reinforcement Learning (RL) provides a promising avenue for training policies from pre-collected datasets when gathering additional interaction data is infeasible",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=24UJqxw1kv",
     "arxiv": "",
     "detail": ""
    }
