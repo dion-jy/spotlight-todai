@@ -1,57 +1,38 @@
 {
  "schema_version": 1,
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 350,
-  "position": 350,
+  "day_index": 351,
+  "position": 351,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-441",
+  "uid": "neurips-2025-spotlight-610",
   "conference": "NeurIPS",
   "year": 2025,
   "track": "Spotlight",
-  "title": "CoLT: The conditional localization test for assessing the accuracy of neural posterior estimates",
+  "title": "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning",
   "authors": [
-   "Tianyu Chen",
-   "Vansh Bansal",
-   "James G. Scott"
+   "Jiaru Zou",
+   "Yikun Ban",
+   "Zihao Li",
+   "Yunzhe Qi",
+   "Ruizhong Qiu",
+   "Ling Yang",
+   "Jingrui He"
   ],
   "affiliation": "",
-  "summary": "We consider the problem of validating whether a neural posterior estimate $q(\\theta \\mid x)$ is an accurate approximation to the true, unknown true posterior $p(\\theta \\mid x)$",
+  "summary": "Large language models are typically adapted to downstream tasks through supervised fine-tuning on domain-specific data",
   "links": {
-   "openreview": "https://openreview.net/forum?id=761hggw1Wx",
+   "openreview": "https://openreview.net/forum?id=MRvxlTlkNQ",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-610",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning",
-   "authors": [
-    "Jiaru Zou",
-    "Yikun Ban",
-    "Zihao Li",
-    "Yunzhe Qi",
-    "Ruizhong Qiu",
-    "Ling Yang",
-    "Jingrui He"
-   ],
-   "affiliation": "",
-   "summary": "Large language models are typically adapted to downstream tasks through supervised fine-tuning on domain-specific data",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=MRvxlTlkNQ",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-oral-72",
    "conference": "NeurIPS",
@@ -112,6 +93,24 @@
     "openreview": "https://openreview.net/forum?id=LvhItGvox7",
     "arxiv": "",
     "detail": ""
+   }
+  },
+  {
+   "uid": "icml-2026-oral-26",
+   "conference": "ICML",
+   "year": 2026,
+   "track": "Oral",
+   "title": "Revenue Efficiency of Correlated Equilibria in First Price Auctions",
+   "authors": [
+    "Anders Bo Ipsen",
+    "Stratis Skoulakis"
+   ],
+   "affiliation": "Aarhus U",
+   "summary": "Analyzes the revenue efficiency of correlated equilibria in first-price auctions.",
+   "links": {
+    "openreview": "",
+    "arxiv": "",
+    "detail": "https://icml.cc/virtual/2026/oral/71054"
    }
   }
  ]
