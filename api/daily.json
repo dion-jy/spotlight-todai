@@ -1,61 +1,38 @@
 {
  "schema_version": 1,
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 351,
-  "position": 351,
+  "day_index": 352,
+  "position": 352,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-610",
+  "uid": "neurips-2026-oral-72",
   "conference": "NeurIPS",
-  "year": 2025,
-  "track": "Spotlight",
-  "title": "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning",
+  "year": 2026,
+  "track": "Oral",
+  "title": "CURE: Counterfactual Unsafe-token Re-masking for Diffusion Large Language Model Test-time Alignment",
   "authors": [
-   "Jiaru Zou",
-   "Yikun Ban",
-   "Zihao Li",
-   "Yunzhe Qi",
-   "Ruizhong Qiu",
-   "Ling Yang",
-   "Jingrui He"
+   "Lichao Wang",
+   "Mingquan Zhang",
+   "Xian Zhang",
+   "Juntao Dai",
+   "Chi Liu",
+   "Yaodong Yang",
+   "Jingwei Yi"
   ],
-  "affiliation": "",
-  "summary": "Large language models are typically adapted to downstream tasks through supervised fine-tuning on domain-specific data",
+  "affiliation": "Beijing Institute of Technology",
+  "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=MRvxlTlkNQ",
+   "openreview": "https://openreview.net/forum?id=XF2UgJwAIj",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-oral-72",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Oral",
-   "title": "CURE: Counterfactual Unsafe-token Re-masking for Diffusion Large Language Model Test-time Alignment",
-   "authors": [
-    "Lichao Wang",
-    "Mingquan Zhang",
-    "Xian Zhang",
-    "Juntao Dai",
-    "Chi Liu",
-    "Yaodong Yang",
-    "Jingwei Yi"
-   ],
-   "affiliation": "Beijing Institute of Technology",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=XF2UgJwAIj",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2025-spotlight-114",
    "conference": "NeurIPS",
@@ -111,6 +88,26 @@
     "openreview": "",
     "arxiv": "",
     "detail": "https://icml.cc/virtual/2026/oral/71054"
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-543",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "AdaSPEC: Selective Knowledge Distillation for Efficient Speculative Decoders",
+   "authors": [
+    "Yuezhou Hu",
+    "Jiaxin Guo",
+    "Xinyu Feng",
+    "Tuo Zhao"
+   ],
+   "affiliation": "",
+   "summary": "Speculative Decoding (SD) accelerates large language model inference by employing a small draft model to generate predictions, which are then verified by a larger target model",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=zNLlglSOwD",
+    "arxiv": "",
+    "detail": ""
    }
   }
  ]
