@@ -1,58 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 352,
-  "position": 352,
+  "day_index": 353,
+  "position": 353,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-oral-72",
+  "uid": "neurips-2025-spotlight-114",
   "conference": "NeurIPS",
-  "year": 2026,
-  "track": "Oral",
-  "title": "CURE: Counterfactual Unsafe-token Re-masking for Diffusion Large Language Model Test-time Alignment",
+  "year": 2025,
+  "track": "Spotlight",
+  "title": "Forecasting in Offline Reinforcement Learning for Non-stationary Environments",
   "authors": [
-   "Lichao Wang",
-   "Mingquan Zhang",
-   "Xian Zhang",
-   "Juntao Dai",
-   "Chi Liu",
-   "Yaodong Yang",
-   "Jingwei Yi"
+   "Suzan Ece Ada",
+   "Georg Martius",
+   "Emre Ugur",
+   "Erhan Oztop"
   ],
-  "affiliation": "Beijing Institute of Technology",
-  "summary": "",
+  "affiliation": "",
+  "summary": "Offline Reinforcement Learning (RL) provides a promising avenue for training policies from pre-collected datasets when gathering additional interaction data is infeasible",
   "links": {
-   "openreview": "https://openreview.net/forum?id=XF2UgJwAIj",
+   "openreview": "https://openreview.net/forum?id=24UJqxw1kv",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-114",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Forecasting in Offline Reinforcement Learning for Non-stationary Environments",
-   "authors": [
-    "Suzan Ece Ada",
-    "Georg Martius",
-    "Emre Ugur",
-    "Erhan Oztop"
-   ],
-   "affiliation": "",
-   "summary": "Offline Reinforcement Learning (RL) provides a promising avenue for training policies from pre-collected datasets when gathering additional interaction data is infeasible",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=24UJqxw1kv",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-240",
    "conference": "NeurIPS",
@@ -106,6 +83,27 @@
    "summary": "Speculative Decoding (SD) accelerates large language model inference by employing a small draft model to generate predictions, which are then verified by a larger target model",
    "links": {
     "openreview": "https://openreview.net/forum?id=zNLlglSOwD",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-oral-118",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Oral",
+   "title": "TransmissiveGS: Residual-Guided Disentangled Gaussian Splatting for Transmissive Scene Reconstruction and Rendering",
+   "authors": [
+    "Zhenyu Liang",
+    "Xiao Zhang",
+    "Tianchao Li",
+    "Jack C Cheng",
+    "Chi-Keung Tang"
+   ],
+   "affiliation": "The Hong Kong University of Science and Technology",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=69qwhyHQTB",
     "arxiv": "",
     "detail": ""
    }
