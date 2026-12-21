@@ -1,54 +1,34 @@
 {
  "schema_version": 1,
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 353,
-  "position": 353,
+  "day_index": 354,
+  "position": 354,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-114",
+  "uid": "neurips-2026-spotlight-240",
   "conference": "NeurIPS",
-  "year": 2025,
+  "year": 2026,
   "track": "Spotlight",
-  "title": "Forecasting in Offline Reinforcement Learning for Non-stationary Environments",
+  "title": "Anchoring Adversarial Trajectories to Data Manifolds: A Bilevel Transfer Optimization Framework",
   "authors": [
-   "Suzan Ece Ada",
-   "Georg Martius",
-   "Emre Ugur",
-   "Erhan Oztop"
+   "Yaohua Liu",
+   "Yifan Guo",
+   "Jiaxin Gao"
   ],
-  "affiliation": "",
-  "summary": "Offline Reinforcement Learning (RL) provides a promising avenue for training policies from pre-collected datasets when gathering additional interaction data is infeasible",
+  "affiliation": "Dalian University of Technology",
+  "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=24UJqxw1kv",
+   "openreview": "https://openreview.net/forum?id=LvhItGvox7",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-240",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Anchoring Adversarial Trajectories to Data Manifolds: A Bilevel Transfer Optimization Framework",
-   "authors": [
-    "Yaohua Liu",
-    "Yifan Guo",
-    "Jiaxin Gao"
-   ],
-   "affiliation": "Dalian University of Technology",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=LvhItGvox7",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "icml-2026-oral-26",
    "conference": "ICML",
@@ -104,6 +84,26 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=69qwhyHQTB",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-689",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "Differentiable Sparsity via $D$-Gating: Simple and Versatile Structured Penalization",
+   "authors": [
+    "Chris Kolb",
+    "Laetitia Frost",
+    "Bernd Bischl",
+    "David Rügamer"
+   ],
+   "affiliation": "",
+   "summary": "Structured sparsity regularization offers a principled way to compact neural networks, but its non-differentiability breaks compatibility with conventional stochastic gradient descent and requires eit",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=8OGTkEJrmb",
     "arxiv": "",
     "detail": ""
    }
