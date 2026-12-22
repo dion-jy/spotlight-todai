@@ -1,52 +1,33 @@
 {
  "schema_version": 1,
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 354,
-  "position": 354,
+  "day_index": 355,
+  "position": 355,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-240",
-  "conference": "NeurIPS",
+  "uid": "icml-2026-oral-26",
+  "conference": "ICML",
   "year": 2026,
-  "track": "Spotlight",
-  "title": "Anchoring Adversarial Trajectories to Data Manifolds: A Bilevel Transfer Optimization Framework",
+  "track": "Oral",
+  "title": "Revenue Efficiency of Correlated Equilibria in First Price Auctions",
   "authors": [
-   "Yaohua Liu",
-   "Yifan Guo",
-   "Jiaxin Gao"
+   "Anders Bo Ipsen",
+   "Stratis Skoulakis"
   ],
-  "affiliation": "Dalian University of Technology",
-  "summary": "",
+  "affiliation": "Aarhus U",
+  "summary": "Analyzes the revenue efficiency of correlated equilibria in first-price auctions.",
   "links": {
-   "openreview": "https://openreview.net/forum?id=LvhItGvox7",
+   "openreview": "",
    "arxiv": "",
-   "detail": ""
+   "detail": "https://icml.cc/virtual/2026/oral/71054"
   }
  },
  "candidates": [
-  {
-   "uid": "icml-2026-oral-26",
-   "conference": "ICML",
-   "year": 2026,
-   "track": "Oral",
-   "title": "Revenue Efficiency of Correlated Equilibria in First Price Auctions",
-   "authors": [
-    "Anders Bo Ipsen",
-    "Stratis Skoulakis"
-   ],
-   "affiliation": "Aarhus U",
-   "summary": "Analyzes the revenue efficiency of correlated equilibria in first-price auctions.",
-   "links": {
-    "openreview": "",
-    "arxiv": "",
-    "detail": "https://icml.cc/virtual/2026/oral/71054"
-   }
-  },
   {
    "uid": "neurips-2025-spotlight-543",
    "conference": "NeurIPS",
@@ -104,6 +85,28 @@
    "summary": "Structured sparsity regularization offers a principled way to compact neural networks, but its non-differentiability breaks compatibility with conventional stochastic gradient descent and requires eit",
    "links": {
     "openreview": "https://openreview.net/forum?id=8OGTkEJrmb",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-16",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "KnowVis: A Dual-View Benchmark for Diagnosing World-Knowledge Grounding in Text-to-Image Models",
+   "authors": [
+    "Yonghang Yu",
+    "Ruoyu Wang",
+    "Haoyu Zhang",
+    "Lin Qi",
+    "Yawei Zhou",
+    "Changqian Yu"
+   ],
+   "affiliation": "Kling AI",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=XEkhbF0f6x",
     "arxiv": "",
     "detail": ""
    }
