@@ -1,53 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 355,
-  "position": 355,
+  "day_index": 356,
+  "position": 356,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "icml-2026-oral-26",
-  "conference": "ICML",
-  "year": 2026,
-  "track": "Oral",
-  "title": "Revenue Efficiency of Correlated Equilibria in First Price Auctions",
+  "uid": "neurips-2025-spotlight-543",
+  "conference": "NeurIPS",
+  "year": 2025,
+  "track": "Spotlight",
+  "title": "AdaSPEC: Selective Knowledge Distillation for Efficient Speculative Decoders",
   "authors": [
-   "Anders Bo Ipsen",
-   "Stratis Skoulakis"
+   "Yuezhou Hu",
+   "Jiaxin Guo",
+   "Xinyu Feng",
+   "Tuo Zhao"
   ],
-  "affiliation": "Aarhus U",
-  "summary": "Analyzes the revenue efficiency of correlated equilibria in first-price auctions.",
+  "affiliation": "",
+  "summary": "Speculative Decoding (SD) accelerates large language model inference by employing a small draft model to generate predictions, which are then verified by a larger target model",
   "links": {
-   "openreview": "",
+   "openreview": "https://openreview.net/forum?id=zNLlglSOwD",
    "arxiv": "",
-   "detail": "https://icml.cc/virtual/2026/oral/71054"
+   "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-543",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "AdaSPEC: Selective Knowledge Distillation for Efficient Speculative Decoders",
-   "authors": [
-    "Yuezhou Hu",
-    "Jiaxin Guo",
-    "Xinyu Feng",
-    "Tuo Zhao"
-   ],
-   "affiliation": "",
-   "summary": "Speculative Decoding (SD) accelerates large language model inference by employing a small draft model to generate predictions, which are then verified by a larger target model",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=zNLlglSOwD",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-oral-118",
    "conference": "NeurIPS",
@@ -107,6 +89,30 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=XEkhbF0f6x",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-286",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Thinking with Visual Primitives",
+   "authors": [
+    "Ruijie Lu",
+    "Yiyang Ma",
+    "Xiaokang Chen",
+    "Lingxiao Luo",
+    "Zhiyu Wu",
+    "Zizheng Pan",
+    "Ting Chen",
+    "Gang Zeng"
+   ],
+   "affiliation": "Peking University",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=CA9dsXjWGT",
     "arxiv": "",
     "detail": ""
    }
