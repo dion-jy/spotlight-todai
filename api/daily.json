@@ -1,56 +1,36 @@
 {
  "schema_version": 1,
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 356,
-  "position": 356,
+  "day_index": 357,
+  "position": 357,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-543",
+  "uid": "neurips-2026-oral-118",
   "conference": "NeurIPS",
-  "year": 2025,
-  "track": "Spotlight",
-  "title": "AdaSPEC: Selective Knowledge Distillation for Efficient Speculative Decoders",
+  "year": 2026,
+  "track": "Oral",
+  "title": "TransmissiveGS: Residual-Guided Disentangled Gaussian Splatting for Transmissive Scene Reconstruction and Rendering",
   "authors": [
-   "Yuezhou Hu",
-   "Jiaxin Guo",
-   "Xinyu Feng",
-   "Tuo Zhao"
+   "Zhenyu Liang",
+   "Xiao Zhang",
+   "Tianchao Li",
+   "Jack C Cheng",
+   "Chi-Keung Tang"
   ],
-  "affiliation": "",
-  "summary": "Speculative Decoding (SD) accelerates large language model inference by employing a small draft model to generate predictions, which are then verified by a larger target model",
+  "affiliation": "The Hong Kong University of Science and Technology",
+  "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=zNLlglSOwD",
+   "openreview": "https://openreview.net/forum?id=69qwhyHQTB",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-oral-118",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Oral",
-   "title": "TransmissiveGS: Residual-Guided Disentangled Gaussian Splatting for Transmissive Scene Reconstruction and Rendering",
-   "authors": [
-    "Zhenyu Liang",
-    "Xiao Zhang",
-    "Tianchao Li",
-    "Jack C Cheng",
-    "Chi-Keung Tang"
-   ],
-   "affiliation": "The Hong Kong University of Science and Technology",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=69qwhyHQTB",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2025-spotlight-689",
    "conference": "NeurIPS",
@@ -113,6 +93,24 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=CA9dsXjWGT",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-331",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Mecha-nudges for Machines",
+   "authors": [
+    "Giulio Frey",
+    "Kawin Ethayarajh"
+   ],
+   "affiliation": "University of Chicago",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=1GN874s1AI",
     "arxiv": "",
     "detail": ""
    }
