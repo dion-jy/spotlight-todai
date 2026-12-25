@@ -1,56 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 357,
-  "position": 357,
+  "day_index": 358,
+  "position": 358,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-oral-118",
+  "uid": "neurips-2025-spotlight-689",
   "conference": "NeurIPS",
-  "year": 2026,
-  "track": "Oral",
-  "title": "TransmissiveGS: Residual-Guided Disentangled Gaussian Splatting for Transmissive Scene Reconstruction and Rendering",
+  "year": 2025,
+  "track": "Spotlight",
+  "title": "Differentiable Sparsity via $D$-Gating: Simple and Versatile Structured Penalization",
   "authors": [
-   "Zhenyu Liang",
-   "Xiao Zhang",
-   "Tianchao Li",
-   "Jack C Cheng",
-   "Chi-Keung Tang"
+   "Chris Kolb",
+   "Laetitia Frost",
+   "Bernd Bischl",
+   "David Rügamer"
   ],
-  "affiliation": "The Hong Kong University of Science and Technology",
-  "summary": "",
+  "affiliation": "",
+  "summary": "Structured sparsity regularization offers a principled way to compact neural networks, but its non-differentiability breaks compatibility with conventional stochastic gradient descent and requires eit",
   "links": {
-   "openreview": "https://openreview.net/forum?id=69qwhyHQTB",
+   "openreview": "https://openreview.net/forum?id=8OGTkEJrmb",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-689",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Differentiable Sparsity via $D$-Gating: Simple and Versatile Structured Penalization",
-   "authors": [
-    "Chris Kolb",
-    "Laetitia Frost",
-    "Bernd Bischl",
-    "David Rügamer"
-   ],
-   "affiliation": "",
-   "summary": "Structured sparsity regularization offers a principled way to compact neural networks, but its non-differentiability breaks compatibility with conventional stochastic gradient descent and requires eit",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=8OGTkEJrmb",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-16",
    "conference": "NeurIPS",
@@ -111,6 +90,27 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=1GN874s1AI",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-218",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
+   "authors": [
+    "Jiacheng Xu",
+    "Shuo He",
+    "Fuxiang Zhang",
+    "Chaojie Wang",
+    "Bo An"
+   ],
+   "affiliation": "Nanyang Technological University",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=RpadYP6yxY",
     "arxiv": "",
     "detail": ""
    }
