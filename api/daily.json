@@ -1,57 +1,37 @@
 {
  "schema_version": 1,
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 358,
-  "position": 358,
+  "day_index": 359,
+  "position": 359,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2025-spotlight-689",
+  "uid": "neurips-2026-spotlight-16",
   "conference": "NeurIPS",
-  "year": 2025,
+  "year": 2026,
   "track": "Spotlight",
-  "title": "Differentiable Sparsity via $D$-Gating: Simple and Versatile Structured Penalization",
+  "title": "KnowVis: A Dual-View Benchmark for Diagnosing World-Knowledge Grounding in Text-to-Image Models",
   "authors": [
-   "Chris Kolb",
-   "Laetitia Frost",
-   "Bernd Bischl",
-   "David Rügamer"
+   "Yonghang Yu",
+   "Ruoyu Wang",
+   "Haoyu Zhang",
+   "Lin Qi",
+   "Yawei Zhou",
+   "Changqian Yu"
   ],
-  "affiliation": "",
-  "summary": "Structured sparsity regularization offers a principled way to compact neural networks, but its non-differentiability breaks compatibility with conventional stochastic gradient descent and requires eit",
+  "affiliation": "Kling AI",
+  "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=8OGTkEJrmb",
+   "openreview": "https://openreview.net/forum?id=XEkhbF0f6x",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-16",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "KnowVis: A Dual-View Benchmark for Diagnosing World-Knowledge Grounding in Text-to-Image Models",
-   "authors": [
-    "Yonghang Yu",
-    "Ruoyu Wang",
-    "Haoyu Zhang",
-    "Lin Qi",
-    "Yawei Zhou",
-    "Changqian Yu"
-   ],
-   "affiliation": "Kling AI",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=XEkhbF0f6x",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-286",
    "conference": "NeurIPS",
@@ -111,6 +91,24 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=RpadYP6yxY",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-36",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Large language models can not and should not be banned from peer review",
+   "authors": [
+    "Anat Kleiman",
+    "Gustaf Ahdritz"
+   ],
+   "affiliation": "Harvard University",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=etNM2edhNT",
     "arxiv": "",
     "detail": ""
    }
