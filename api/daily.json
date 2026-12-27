@@ -1,61 +1,39 @@
 {
  "schema_version": 1,
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 359,
-  "position": 359,
+  "day_index": 360,
+  "position": 360,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-16",
+  "uid": "neurips-2026-spotlight-286",
   "conference": "NeurIPS",
   "year": 2026,
   "track": "Spotlight",
-  "title": "KnowVis: A Dual-View Benchmark for Diagnosing World-Knowledge Grounding in Text-to-Image Models",
+  "title": "Thinking with Visual Primitives",
   "authors": [
-   "Yonghang Yu",
-   "Ruoyu Wang",
-   "Haoyu Zhang",
-   "Lin Qi",
-   "Yawei Zhou",
-   "Changqian Yu"
+   "Ruijie Lu",
+   "Yiyang Ma",
+   "Xiaokang Chen",
+   "Lingxiao Luo",
+   "Zhiyu Wu",
+   "Zizheng Pan",
+   "Ting Chen",
+   "Gang Zeng"
   ],
-  "affiliation": "Kling AI",
+  "affiliation": "Peking University",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=XEkhbF0f6x",
+   "openreview": "https://openreview.net/forum?id=CA9dsXjWGT",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-286",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Thinking with Visual Primitives",
-   "authors": [
-    "Ruijie Lu",
-    "Yiyang Ma",
-    "Xiaokang Chen",
-    "Lingxiao Luo",
-    "Zhiyu Wu",
-    "Zizheng Pan",
-    "Ting Chen",
-    "Gang Zeng"
-   ],
-   "affiliation": "Peking University",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=CA9dsXjWGT",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-331",
    "conference": "NeurIPS",
@@ -109,6 +87,26 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=etNM2edhNT",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-oral-100",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Oral",
+   "title": "LoRAcles: Self-Supervised Weight-Space Interpretability at Scale",
+   "authors": [
+    "Celeste De Schamphelaere",
+    "Jan Bauer",
+    "Neel Nanda",
+    "Euan Ong"
+   ],
+   "affiliation": "MATS",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=EOoc3j4hW8",
     "arxiv": "",
     "detail": ""
    }
