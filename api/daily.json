@@ -1,57 +1,33 @@
 {
  "schema_version": 1,
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 360,
-  "position": 360,
+  "day_index": 361,
+  "position": 361,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-286",
+  "uid": "neurips-2026-spotlight-331",
   "conference": "NeurIPS",
   "year": 2026,
   "track": "Spotlight",
-  "title": "Thinking with Visual Primitives",
+  "title": "Mecha-nudges for Machines",
   "authors": [
-   "Ruijie Lu",
-   "Yiyang Ma",
-   "Xiaokang Chen",
-   "Lingxiao Luo",
-   "Zhiyu Wu",
-   "Zizheng Pan",
-   "Ting Chen",
-   "Gang Zeng"
+   "Giulio Frey",
+   "Kawin Ethayarajh"
   ],
-  "affiliation": "Peking University",
+  "affiliation": "University of Chicago",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=CA9dsXjWGT",
+   "openreview": "https://openreview.net/forum?id=1GN874s1AI",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-331",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Mecha-nudges for Machines",
-   "authors": [
-    "Giulio Frey",
-    "Kawin Ethayarajh"
-   ],
-   "affiliation": "University of Chicago",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=1GN874s1AI",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-218",
    "conference": "NeurIPS",
@@ -107,6 +83,23 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=EOoc3j4hW8",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-47",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "Blameless Users in a Clean Room: Defining Copyright Protection for Generative Models",
+   "authors": [
+    "Aloni Cohen"
+   ],
+   "affiliation": "",
+   "summary": "Are there any conditions under which a generative model’s outputs are guaranteed not to infringe the copyrights of its training data? This is the question of \"provable copyright protection\" first pose",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=V8SndhCN0z",
     "arxiv": "",
     "detail": ""
    }
