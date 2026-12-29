@@ -1,54 +1,36 @@
 {
  "schema_version": 1,
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 361,
-  "position": 361,
+  "day_index": 362,
+  "position": 362,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-331",
+  "uid": "neurips-2026-spotlight-218",
   "conference": "NeurIPS",
   "year": 2026,
   "track": "Spotlight",
-  "title": "Mecha-nudges for Machines",
+  "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
   "authors": [
-   "Giulio Frey",
-   "Kawin Ethayarajh"
+   "Jiacheng Xu",
+   "Shuo He",
+   "Fuxiang Zhang",
+   "Chaojie Wang",
+   "Bo An"
   ],
-  "affiliation": "University of Chicago",
+  "affiliation": "Nanyang Technological University",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=1GN874s1AI",
+   "openreview": "https://openreview.net/forum?id=RpadYP6yxY",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-218",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
-   "authors": [
-    "Jiacheng Xu",
-    "Shuo He",
-    "Fuxiang Zhang",
-    "Chaojie Wang",
-    "Bo An"
-   ],
-   "affiliation": "Nanyang Technological University",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=RpadYP6yxY",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-36",
    "conference": "NeurIPS",
@@ -100,6 +82,24 @@
    "summary": "Are there any conditions under which a generative model’s outputs are guaranteed not to infringe the copyrights of its training data? This is the question of \"provable copyright protection\" first pose",
    "links": {
     "openreview": "https://openreview.net/forum?id=V8SndhCN0z",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-91",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "Learning Gaussian Conditional Distributions using Neural Ratio Estimation is Hard",
+   "authors": [
+    "Pierre Glaser",
+    "Arthur Gretton"
+   ],
+   "affiliation": "University College London",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=puXNHGNUWY",
     "arxiv": "",
     "detail": ""
    }
