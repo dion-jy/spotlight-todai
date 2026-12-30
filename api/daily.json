@@ -1,54 +1,33 @@
 {
  "schema_version": 1,
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 362,
-  "position": 362,
+  "day_index": 363,
+  "position": 363,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-218",
+  "uid": "neurips-2026-spotlight-36",
   "conference": "NeurIPS",
   "year": 2026,
   "track": "Spotlight",
-  "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
+  "title": "Large language models can not and should not be banned from peer review",
   "authors": [
-   "Jiacheng Xu",
-   "Shuo He",
-   "Fuxiang Zhang",
-   "Chaojie Wang",
-   "Bo An"
+   "Anat Kleiman",
+   "Gustaf Ahdritz"
   ],
-  "affiliation": "Nanyang Technological University",
+  "affiliation": "Harvard University",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=RpadYP6yxY",
+   "openreview": "https://openreview.net/forum?id=etNM2edhNT",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-spotlight-36",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Spotlight",
-   "title": "Large language models can not and should not be banned from peer review",
-   "authors": [
-    "Anat Kleiman",
-    "Gustaf Ahdritz"
-   ],
-   "affiliation": "Harvard University",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=etNM2edhNT",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-oral-100",
    "conference": "NeurIPS",
@@ -100,6 +79,27 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=puXNHGNUWY",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2026-spotlight-301",
+   "conference": "NeurIPS",
+   "year": 2026,
+   "track": "Spotlight",
+   "title": "MonoChunk3D: Monocular Online 3D Instance Segmentation with Persistent Instance States",
+   "authors": [
+    "Yibo Zhao",
+    "Jingzhi Zhou",
+    "Yigong Zhang",
+    "Jian Yang",
+    "Jin Xie"
+   ],
+   "affiliation": "",
+   "summary": "",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=8F9VWmr6fN",
     "arxiv": "",
     "detail": ""
    }
