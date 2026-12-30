@@ -74,6 +74,10 @@ PILOT_UIDS = [
 # helpers
 # --------------------------------------------------------------------------- #
 
+GTAG = '''<script async src="https://www.googletagmanager.com/gtag/js?id=G-9PZY5L3VB4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9PZY5L3VB4');</script>'''
+
+
 def esc(s):
     """HTML-escape. Mirrors esc() in build.py / index.html."""
     if s is None:
@@ -357,6 +361,7 @@ def render_page(p, slugs, papers, topics_by_uid, index):
     h.append('<html lang="en">')
     h.append("<head>")
     h.append('<meta charset="utf-8">')
+    h.append(GTAG)
     h.append('<meta name="viewport" content="width=device-width, initial-scale=1">')
     h.append("<title>%s — %s | %s</title>" % (esc(p["title"]), esc(venue), SITE_NAME))
     h.append('<meta name="description" content="%s">' % esc(desc))
@@ -510,6 +515,7 @@ def render_venue_page(vslug, group, all_groups, slugs):
     h.append('<html lang="en">')
     h.append("<head>")
     h.append('<meta charset="utf-8">')
+    h.append(GTAG)
     h.append('<meta name="viewport" content="width=device-width, initial-scale=1">')
     h.append("<title>%s</title>" % esc(title))
     h.append('<meta name="description" content="%s">' % esc(desc))
