@@ -1,53 +1,35 @@
 {
  "schema_version": 1,
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 363,
-  "position": 363,
+  "day_index": 364,
+  "position": 364,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-spotlight-36",
+  "uid": "neurips-2026-oral-100",
   "conference": "NeurIPS",
   "year": 2026,
-  "track": "Spotlight",
-  "title": "Large language models can not and should not be banned from peer review",
+  "track": "Oral",
+  "title": "LoRAcles: Self-Supervised Weight-Space Interpretability at Scale",
   "authors": [
-   "Anat Kleiman",
-   "Gustaf Ahdritz"
+   "Celeste De Schamphelaere",
+   "Jan Bauer",
+   "Neel Nanda",
+   "Euan Ong"
   ],
-  "affiliation": "Harvard University",
+  "affiliation": "MATS",
   "summary": "",
   "links": {
-   "openreview": "https://openreview.net/forum?id=etNM2edhNT",
+   "openreview": "https://openreview.net/forum?id=EOoc3j4hW8",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2026-oral-100",
-   "conference": "NeurIPS",
-   "year": 2026,
-   "track": "Oral",
-   "title": "LoRAcles: Self-Supervised Weight-Space Interpretability at Scale",
-   "authors": [
-    "Celeste De Schamphelaere",
-    "Jan Bauer",
-    "Neel Nanda",
-    "Euan Ong"
-   ],
-   "affiliation": "MATS",
-   "summary": "",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=EOoc3j4hW8",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2025-spotlight-47",
    "conference": "NeurIPS",
@@ -100,6 +82,26 @@
    "summary": "",
    "links": {
     "openreview": "https://openreview.net/forum?id=8F9VWmr6fN",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-oral-7",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Oral",
+   "title": "Optimal Mistake Bounds for Transductive Online Learning",
+   "authors": [
+    "Zachary Chase",
+    "Steve Hanneke",
+    "Shay Moran",
+    "Jonathan Shafer"
+   ],
+   "affiliation": "University of California, San Diego",
+   "summary": "We resolve a 30-year-old open problem concerning the power of unlabeled data in online learning by tightly quantifying the gap between transductive and standard online learning. We prove that for every concept class $\\mathcal{H}$ with Littlestone dimension $d$, the transductive mistake bound is at least $\\Omega(\\sqrt{d})$.",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=EoebmBe9fG",
     "arxiv": "",
     "detail": ""
    }
