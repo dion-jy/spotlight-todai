@@ -1,52 +1,32 @@
 {
  "schema_version": 1,
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "timezone": "Asia/Seoul",
  "rotation": {
-  "day_index": 364,
-  "position": 364,
+  "day_index": 365,
+  "position": 365,
   "cycle_length_days": 1625,
   "epoch": "2026-01-01",
   "method": "stable-hash permutation walked by days-since-epoch; reproducible & non-repeating"
  },
  "paper": {
-  "uid": "neurips-2026-oral-100",
+  "uid": "neurips-2025-spotlight-47",
   "conference": "NeurIPS",
-  "year": 2026,
-  "track": "Oral",
-  "title": "LoRAcles: Self-Supervised Weight-Space Interpretability at Scale",
+  "year": 2025,
+  "track": "Spotlight",
+  "title": "Blameless Users in a Clean Room: Defining Copyright Protection for Generative Models",
   "authors": [
-   "Celeste De Schamphelaere",
-   "Jan Bauer",
-   "Neel Nanda",
-   "Euan Ong"
+   "Aloni Cohen"
   ],
-  "affiliation": "MATS",
-  "summary": "",
+  "affiliation": "",
+  "summary": "Are there any conditions under which a generative model’s outputs are guaranteed not to infringe the copyrights of its training data? This is the question of \"provable copyright protection\" first pose",
   "links": {
-   "openreview": "https://openreview.net/forum?id=EOoc3j4hW8",
+   "openreview": "https://openreview.net/forum?id=V8SndhCN0z",
    "arxiv": "",
    "detail": ""
   }
  },
  "candidates": [
-  {
-   "uid": "neurips-2025-spotlight-47",
-   "conference": "NeurIPS",
-   "year": 2025,
-   "track": "Spotlight",
-   "title": "Blameless Users in a Clean Room: Defining Copyright Protection for Generative Models",
-   "authors": [
-    "Aloni Cohen"
-   ],
-   "affiliation": "",
-   "summary": "Are there any conditions under which a generative model’s outputs are guaranteed not to infringe the copyrights of its training data? This is the question of \"provable copyright protection\" first pose",
-   "links": {
-    "openreview": "https://openreview.net/forum?id=V8SndhCN0z",
-    "arxiv": "",
-    "detail": ""
-   }
-  },
   {
    "uid": "neurips-2026-spotlight-91",
    "conference": "NeurIPS",
@@ -102,6 +82,26 @@
    "summary": "We resolve a 30-year-old open problem concerning the power of unlabeled data in online learning by tightly quantifying the gap between transductive and standard online learning. We prove that for every concept class $\\mathcal{H}$ with Littlestone dimension $d$, the transductive mistake bound is at least $\\Omega(\\sqrt{d})$.",
    "links": {
     "openreview": "https://openreview.net/forum?id=EoebmBe9fG",
+    "arxiv": "",
+    "detail": ""
+   }
+  },
+  {
+   "uid": "neurips-2025-spotlight-424",
+   "conference": "NeurIPS",
+   "year": 2025,
+   "track": "Spotlight",
+   "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned Reinforcement Learning",
+   "authors": [
+    "Hongjoon Ahn",
+    "Heewoong Choi",
+    "Jisu Han",
+    "Taesup Moon"
+   ],
+   "affiliation": "",
+   "summary": "Offline goal-conditioned reinforcement learning (GCRL) offers a practical learning paradigm in which goal-reaching policies are trained from abundant state–action trajectory datasets without additiona",
+   "links": {
+    "openreview": "https://openreview.net/forum?id=gfXBNBKx02",
     "arxiv": "",
     "detail": ""
    }
